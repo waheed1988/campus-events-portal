@@ -1,0 +1,124 @@
+# 🎓 Campus Events Portal
+
+> A Smart University Event Management System — Middle East College (MEC)
+> Diploma Project · PROJS 0001 · 2024
+
+---
+
+## 🖥️ البرنامج المطلوب (Required Software)
+
+| البرنامج | الرابط | ملاحظة |
+|----------|--------|--------|
+| **VS Code** | https://code.visualstudio.com | محرر الكود (مجاني) |
+| **Node.js** (v18+) | https://nodejs.org | بيئة التشغيل |
+
+---
+
+## 🚀 طريقة التشغيل (How to Run)
+
+### الخطوة 1 — افتح VS Code
+```
+File → Open Folder → اختر مجلد CampusEventsPortal
+```
+
+### الخطوة 2 — افتح الـ Terminal في VS Code
+```
+Terminal → New Terminal    (أو Ctrl + `)
+```
+
+### الخطوة 3 — ثبّت المكتبات
+```bash
+npm install
+```
+
+### الخطوة 4 — شغّل التطبيق
+```bash
+npm run dev
+```
+
+### الخطوة 5 — افتح المتصفح
+```
+http://localhost:5173
+```
+
+---
+
+## 🔐 حسابات الدخول
+
+| الدور | البريد | كلمة المرور |
+|-------|--------|-------------|
+| 👨‍🎓 Student | student@mec.edu.om | student123 |
+| 🛡️ Admin   | admin@mec.edu.om   | admin123   |
+
+---
+
+## ✨ المميزات
+
+### للطالب (Student)
+- تصفح الفعاليات مع فلتر الفئات والبحث
+- تسجيل في الفعاليات
+- عرض QR Code عند الدخول للفعالية
+- صفحة "فعالياتي" مع جميع التسجيلات
+- صفحة الملف الشخصي
+
+### للأدمين (Admin)
+- Dashboard مع إحصائيات وبار شارت أسبوعي
+- إضافة وحذف فعاليات
+- عرض جميع التسجيلات مع فلتر
+- لوحة تحكم متكاملة
+
+---
+
+## 📁 هيكل المشروع
+
+```
+CampusEventsPortal/
+├── package.json              ← تبعيات المشروع
+├── vite.config.js            ← إعدادات Vite
+├── index.html                ← صفحة HTML الرئيسية
+└── src/
+    ├── main.jsx              ← نقطة الدخول
+    ├── App.jsx               ← المتحكم الرئيسي
+    ├── index.css             ← الستايل العام
+    ├── constants.js          ← الألوان والثوابت
+    ├── data/
+    │   └── events.js         ← بيانات الفعاليات
+    ├── components/
+    │   ├── Icons.jsx         ← كل الأيقونات
+    │   ├── Toast.jsx         ← إشعارات
+    │   ├── QRCode.jsx        ← مولّد QR Code
+    │   ├── BarChart.jsx      ← بار شارت
+    │   ├── BottomNav.jsx     ← شريط التنقل
+    │   └── Field.jsx         ← حقل الإدخال
+    └── screens/
+        ├── LoginScreen.jsx   ← شاشة تسجيل الدخول
+        ├── student/
+        │   ├── StudentApp.jsx     ← تطبيق الطالب
+        │   ├── DetailScreen.jsx   ← تفاصيل الفعالية
+        │   ├── QRScreen.jsx       ← QR Code
+        │   ├── MyEventsTab.jsx    ← فعالياتي
+        │   └── ProfileTab.jsx     ← الملف الشخصي
+        └── admin/
+            └── AdminApp.jsx       ← تطبيق الأدمين
+```
+
+---
+
+## 🛠️ التقنيات المستخدمة
+
+| التقنية | الاستخدام |
+|---------|-----------|
+| React 18 | واجهة المستخدم |
+| Vite 5 | أداة البناء والتطوير |
+| CSS (inline) | التصميم بدون framework |
+| React Hooks | إدارة الحالة (useState) |
+| SVG | الأيقونات ومولّد QR |
+
+---
+
+## 📦 بناء النسخة النهائية
+
+```bash
+npm run build
+```
+سيُنشئ مجلد `dist/` يمكن رفعه على أي خادم.
